@@ -44,7 +44,7 @@ Start from weaker requirements to have some time to adapt without breaking the b
 * Where we can separate changes easiest
 * Starting from top or bottom of dependency graph
 
-
+---
 ### ZONES during migration (phases)
 
 Some IDEs, IntelliJ for instance, allow to define custom code formatter rules for user defined 
