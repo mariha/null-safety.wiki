@@ -23,7 +23,7 @@ Some ideas and tools to consider:
     based on null values detection during program execution
     
 
-##### Dev tools thresholds
+#### Dev tools thresholds
 
 Start from weaker requirements to have some time to adapt without breaking the build
      
@@ -37,7 +37,7 @@ Start from weaker requirements to have some time to adapt without breaking the b
      weak -> strong requirement to accept PR
 
 
-##### [Clusters of] modules annotating order
+#### [Clusters of] modules annotating order
 
 * Where most NPE exceptions flee first
 * Where we change code most often
@@ -45,7 +45,7 @@ Start from weaker requirements to have some time to adapt without breaking the b
 * Starting from top or bottom of dependency graph
 
 
-##### ZONES during migration (phases)
+### ZONES during migration (phases)
 
 Some IDEs, IntelliJ for instance, allow to define custom code formatter rules for user defined 
 scopes in the code. During migration, different scopes can be used to easily distinguish between 
